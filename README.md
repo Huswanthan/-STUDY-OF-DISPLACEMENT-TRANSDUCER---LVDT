@@ -23,7 +23,7 @@ of multi meter.
 5. The trainer is switched on and the output DC voltage is measured using multimeter by
 connecting it across DC output + and – respectively.
 6. The displacement is varied with the help of screw gauge and the corresponding output
-voltages are noted down.
+voltages are noted down. 
 7. The screw gauge is adjusted for maximum displacement and then stopped.
 8. A graph between displacement and output voltage is drawn.
 
