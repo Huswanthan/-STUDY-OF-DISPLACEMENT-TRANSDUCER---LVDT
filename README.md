@@ -31,5 +31,6 @@ voltages are noted down.
 <img width="575" height="457" alt="image" src="https://github.com/user-attachments/assets/99a3dafe-99f5-4b37-ba07-2c82b84cb5bd" />
 
 RESULT:
+<img width="1915" height="1032" alt="image" src="https://github.com/user-attachments/assets/0fa21fac-e0a5-475e-aee5-1151d13caa83" />
 
-
+<img width="1907" height="1027" alt="image" src="https://github.com/user-attachments/assets/0de06c79-a15c-4145-8d6a-32a4b0ed4516" />
